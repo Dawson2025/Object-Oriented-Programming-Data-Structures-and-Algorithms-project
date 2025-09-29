@@ -1,0 +1,5 @@
+### Playlist Performance Benchmark Suite (C#, .NET 8)
+- To demonstrate proficiency in object oriented programming in C#, data structures and algorithms, built a backend playlist engine 3 times using 3 different data structures (array/list, custom doubly linked list, hashmap) across four runnable .NET 8 console apps, each shipping the five core playlist operations users expect (`AddSong`, `RemoveSong`, `PlayNext`, `MoveSongUp`, and `MoveSongDown`), plus a `ShowPlaylist` view so both engineers and users know exactly what the interface delivers.
+- Hardened the implementation with 64 NUnit unit tests and custom performance harnesses, so every operation is validated functionally and benchmarked under 100/1k/10k/100k-operation workloads, capturing 96 timing data points and showing optimal use and performance of each data structure.
+- Synthesized the performance results into a report.md file, and used a conceptual understanding of data structures and how they work to decide which data structures/data structure combinations would be the best to use for features like this one. 
+
